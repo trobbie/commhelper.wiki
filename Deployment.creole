@@ -1,7 +1,7 @@
 Development Workflow:
 # Define modifications to be done, unless trivial change
-## Open JIRA issue ticket; note Issue number (#) for branch name below
-## `git checkout -b CH-#` (if for some reason, changes were already made, use `git stash` before this checkout)
+## Open issue ticket; note Issue number (X) for branch name below
+## `git checkout -b CH-X` (if for some reason, changes were already made, use `git stash` before this checkout)
 # Make changes. The following is the entire environment setup for coding.
 ## Ensure Database is running 
 ### (MongoDB - TODO: command)
@@ -11,18 +11,15 @@ Development Workflow:
 ## Run `npm e2e` before committing
 ## VS Code is used as the IDE
 # Commit and Push to GIT
-## `git add` (to all files to commit)
-## `git commit -m "message"`
-## `git rebase CH=# master`
-## `git push`
+## Prefix final commit messages with "CH-X #X "
 
 Environments:
 
-* Development - local machine, VS Code IDE 
-** Data: json-server (seed data archived but to be ignored after git clone)
+* Development (dev)- local machine, VS Code IDE 
+** Data: DynamoDB Local (w/seed data)
 ** Lifetime: local machine
 
-*  Testing - on every commit, deploy code and perform unit and integration tests
+*  CI Testing (ci_test)- on every commit, deploy code and perform unit and integration tests
 ** Data: reset data to testing/staging data (using script)
 ** Lifetime: temporary container (i.e. just to test whether can push to staging)
 
