@@ -2,7 +2,7 @@
 
 Community helper is intended to help communities organize helpers for events.
 
-* [Data](https://github.com/trobbie/commhelper/wiki/Entities)
+* [Entities (Details)](https://github.com/trobbie/commhelper/wiki/Entities)
 * [API Web Service](https://github.com/trobbie/commhelper/wiki/API-Web-Service)
 * [Environments and Development workflow](https://github.com/trobbie/commhelper/wiki/Deployment)
 
@@ -10,7 +10,7 @@ Community helper is intended to help communities organize helpers for events.
 
 This project humbly originated from an intention of helping my wife organize babysitting for us with all the wonderful volunteers we have at our church. The end goal is to aid organizing for any event for any type of community.
 
-## Entities: ##
+## Entities (Summary): ##
 
 The following entities exist:
 (Details [HERE](https://github.com/trobbie/commhelper/wiki/Entities))
