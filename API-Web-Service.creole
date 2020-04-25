@@ -1,7 +1,7 @@
 ===Root URI: 
 {{{ https://{hostname}/api/v1 }}}
 ----
-===Access:\\
+===Access:
 The web service will only be accessible from an application with an appropriate API key.  It will not be a public API.  The application will require a logged in user (which it authenticates itself) then accesses data in the context of that user by including the user id with the resource URI.
 
 ----
