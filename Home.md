@@ -2,9 +2,9 @@
 
 Community helper is intended to help communities organize helpers for events.
 
-* [Data](https://bitbucket.org/trobbie/commhelper/wiki/Entities)
-* [API Web Service](https://bitbucket.org/trobbie/commhelper/wiki/API%20Web%20Service)
-* [Environments and Development workflow](https://bitbucket.org/trobbie/commhelper/wiki/Deployment)
+* [Data](https://github.com/trobbie/commhelper/wiki/Entities)
+* [API Web Service](https://github.com/trobbie/commhelper/wiki/API-Web-Service)
+* [Environments and Development workflow](https://github.com/trobbie/commhelper/wiki/Deployment)
 
 ## Background ##
 
@@ -13,7 +13,7 @@ This project humbly originated from an intention of helping my wife organize bab
 ## Entities: ##
 
 The following entities exist:
-(Details [HERE](https://bitbucket.org/trobbie/commhelper/wiki/Entities))
+(Details [HERE](https://github.com/trobbie/commhelper/wiki/Entities))
 
 * Community - A group of people.  By being a part of a community, you effectively subscribe to a channel that informs you of activities connected to that community.
 * Channel - Represents a subscribable entity, which notifies subscribed users of events connected to that channel.  Channels are effectively either communities (which notifies for multiple activities) or single activities. 
